@@ -1,0 +1,12 @@
+{
+  "features": [
+    "Budget and actual for each line, typed as revenue or expense",
+    "Favourable and unfavourable flags that read revenue and expenses the right way round",
+    "Variance and percentage of budget for every line",
+    "Material lines highlighted at a threshold you set",
+    "Totals by type and net income, budget against actual",
+    "Bar chart of budget against actual, and CSV export"
+  ],
+  "how": "Revenue variance is `actual - budget`. Expense variance is `budget - actual`, so both are positive when favourable. `% of budget` is `variance / budget`. Net income variance is revenue variance plus expense variance.",
+  "topics": ["budgeting", "variance-analysis", "bookkeeping", "small-business"]
+}
